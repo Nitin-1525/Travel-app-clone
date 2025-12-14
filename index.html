@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TripMate - Travel App</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://kit.fontawesome.com/6558443b63.js" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="logo">TripMate</div>
+
+    <!-- Hamburger for mobile -->
+    <div class="hamburger" id="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <nav class="nav-menu" id="nav-menu">
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#destinations">Destinations</a></li>
+        <li><a href="#hotels">Hotels</a></li>
+        <li><a href="#budget">Budget</a></li>
+        <li><a href="#translator">Translator</a></li>
+        <li><a href="#memories">Memories</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Explore the World with TripMate</h1>
+      <p>Your Smart Travel Companion for Every Adventure</p>
+      <a href="#" class="btn">Get Started</a>
+    </div>
+  </section>
+
+  <!-- Destinations -->
+  <section id="destinations" class="section">
+    <h2>Popular Destinations</h2>
+
+    <div class="swiper mySwiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+          <div class="card">
+            <img src="images/Dharamsala.jpg" alt="Dharamsala">
+            <div class="card-info">
+              <h3>Dharamsala</h3>
+              <p>Peaceful hill station in Himachal Pradesh, home of the Dalai Lama.</p>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <div class="card">
+            <img src="images/Bodhi Temple.jpg" alt="Bodhi Temple">
+            <div class="card-info">
+              <h3>Bodhi Temple</h3>
+              <p>UNESCO World Heritage site where Buddha attained enlightenment.</p>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <div class="card">
+            <img src="images/Elephant Beach.jpg" alt="Elephant Beach">
+            <div class="card-info">
+              <h3>Elephant Beach</h3>
+              <p>White sand beach in Andaman Islands, famous for water sports.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Swiper Buttons -->
+      <div class="swiper-button-next"></div>
+      <div class="swiper-button-prev"></div>
+    </div>
+  </section>
+
+  <!-- Hotels -->
+  <section id="hotels" class="section">
+    <h2>Hotels</h2>
+
+    <div class="swiper mySwiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+          <div class="card">
+            <img src="images/infinitea-centric-dharamshala.jpg" alt="Hotel Dharamshala">
+            <div class="card-info">
+              <h3>Infinitea Centric</h3>
+              <p>Luxury stay in Dharamshala with breathtaking Himalayan views.</p>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <div class="card">
+            <img src="images/Hotel OM International.jpg" alt="Hotel Om International">
+            <div class="card-info">
+              <h3>Om International</h3>
+              <p>Elegant rooms with homely comfort and modern amenities.</p>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <div class="card">
+            <img src="images/de-foret.jpg" alt="De Foret Resort">
+            <div class="card-info">
+              <h3>De Foret</h3>
+              <p>A nature-inspired resort in Andaman with luxury spa facilities.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Swiper Buttons -->
+      <div class="swiper-button-next"></div>
+      <div class="swiper-button-prev"></div>
+    </div>
+  </section>
+
+  <!-- Tools Section -->
+  <section class="tools">
+    <div class="tools-grid">
+      <!-- Budget Calculator -->
+      <div class="budget-box">
+        <h3>Budget Calculator</h3>
+        <input type="number" placeholder="Number of Days">
+        <input type="number" placeholder="Number of Travelers">
+        <input type="number" placeholder="Daily Cost per Person ($)">
+        <button class="btn">Calculate</button>
+      </div>
+
+      <!-- AI Translator -->
+      <div class="translator-box">
+        <h3>AI Translator</h3>
+        <textarea placeholder="Enter text here..."></textarea>
+        <select>
+          <option disabled selected>Choose Language</option>
+          <option>Spanish</option>
+          <option>French</option>
+          <option>Hindi</option>
+          <option>Chinese</option>
+        </select>
+        <button class="btn">Translate</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Memories Section -->
+  <section id="memories" class="section memories">
+    <h2 class="item-center">Share Your Travel Memories</h2>
+    <p>Upload your photos, videos, and stories to inspire other travelers!</p>
+    <form class="memory-form">
+      <div class="form-group">
+        <label for="media">Upload Photo/Video</label>
+        <input type="file" id="media" name="media" accept="image/*,video/*" multiple>
+      </div>
+      <div class="form-group">
+        <label for="story">Your Travel Story</label>
+        <textarea id="story" name="story" rows="5" placeholder="Write your travel experience..."></textarea>
+      </div>
+      <button type="submit" class="btn">Share Memory</button>
+    </form>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="section about">
+    <h2>About Us</h2>
+    <p>We create personalized travel experiences with smart technology to make your journey seamless.</p>
+    <div class="team">
+      <div class="team-member">
+        <img src="images/team-member-1.jpg" alt="John Smith">
+        <h4>John Smith</h4>
+        <p>Founder & CEO</p>
+      </div>
+      <div class="team-member">
+        <img src="images/team-member-2.jpg" alt="Jane Doe">
+        <h4>Jane Doe</h4>
+        <p>Head of Operations</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section contact">
+    <h2>Contact Us</h2>
+    <form class="form-box">
+      <input type="text" placeholder="Your Name">
+      <input type="email" placeholder="Your Email">
+      <textarea placeholder="Message"></textarea>
+      <button class="btn">Send</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2025 TripMate. All Rights Reserved.</p>
+    <div class="social">
+      <a href="#"><i class="fab fa-facebook"></i></a>
+      <a href="#"><i class="fab fa-twitter"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script>
+    var swiper = new Swiper(".mySwiper", {
+      slidesPerView: 3,
+      spaceBetween: 20,
+      navigation: {
+        nextEl: ".swiper-button-next",
+        prevEl: ".swiper-button-prev",
+      },
+      breakpoints: {
+        768: { slidesPerView: 2 },
+        480: { slidesPerView: 1 }
+      }
+    });
+
+    // Hamburger toggle
+    const hamburger = document.getElementById('hamburger');
+    const navMenu = document.getElementById('nav-menu');
+    hamburger.addEventListener('click', () => {
+      navMenu.classList.toggle('show');
+    });
+  </script>
+</body>
+</html>
